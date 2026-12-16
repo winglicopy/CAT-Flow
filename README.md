@@ -1,6 +1,6 @@
 # CAT-Flow
 ## Example usage:
-``python
+```python
 import torch
 from diffusers import StableDiffusion3Pipeline
 
