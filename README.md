@@ -5,7 +5,7 @@ This is the official implementation of paper: [CAT-Flow: Curvature-Adaptive sTep
 import torch
 from diffusers import StableDiffusion3Pipeline
 
-from Opti_diff_test.scheduling_cat_flow import CATFlowScheduler
+from scheduling_cat_flow import CATFlowScheduler
 
 
 pipe = StableDiffusion3Pipeline.from_pretrained(
