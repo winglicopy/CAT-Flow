@@ -1,4 +1,5 @@
 # CAT-Flow
+This is the official implementation of paper: [CAT-Flow: Curvature-Adaptive sTeps for Flow Matching](https://arxiv.org/abs/2609.01746)
 ## Example usage:
 ```python
 import torch
