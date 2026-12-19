@@ -20,7 +20,7 @@ pipe.scheduler = CATFlowScheduler.from_config(
     min_step_size=0.01,
     moment_decay=0.3,
     adaptivity_scale=3.0,
-    warmup_steps=2,
+    warmup_steps=3,
 )
 
 
