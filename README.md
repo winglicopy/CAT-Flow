@@ -33,8 +33,6 @@ def stop_when_cat_flow_finishes(pipe, step_index, timestep, callback_kwargs):
 image = pipe(
     prompt="A cinematic photograph of a lighthouse during a storm",
     guidance_scale=7.0,
-    height=1024,
-    width=1024,
     num_inference_steps=100,  # maximum evaluation budget, not a fixed count
     generator=torch.Generator(device="cuda").manual_seed(863),
     callback_on_step_end=stop_when_cat_flow_finishes,
